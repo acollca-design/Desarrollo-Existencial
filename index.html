@@ -4,47 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Aron Cuello España">
-    <meta name="description" content="Una web con cosas interesantes">
-    <meta name="keywords" content="gatos">
+    <meta name="description" content="Rankings, comparativas y crisis existenciales sobre lenguajes de programación y desarrollo de software.">
+    <meta name="keywords" content="programación, lenguajes, desarrollo, github, rendimiento, gatos">
     <meta name="robots" content="index, follow">
 
-    <link rel="icon" href="assets/icon.png">
+    <link rel="icon" href="assets/icon.jpg">
     <link rel="stylesheet" href="styles/main.css">
 
-    <title>Desarrollo existencial</title>
+    <title>Desarrollo existencial | Rankings de Programación</title>
 </head>
 <body>
     <header>
-        <h1>Desarrollo existencial</h1>
+        <h1><a class="invisible-link" href="index.html">Desarrollo existencial</a></h1>
+        <p>Código, rendimiento y crisis vocacionales a las 3 de la mañana.</p>
         <nav>
             <ul>
-                <li>Inicio</li>
-                <li>Lista</li>
-                <li>Contacto</li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#listas">Listas</a></li>
+                <li><a href="#sobre-el-blog">Sobre el blog</a></li>
+                <li><a href="pages/contactForm.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <h2>Los mejores lenguajes de programación</h2>
-        <p>A continuación tienes diferentes listas de lenguajes de programación más rápidos, más usados, más usados en algo.</p>
-        <article>
-            <h3><a href="pages/lists/progUsed.html">Lenguajes de programación más utilizados</a></h3>
-            <p>Aquí encontrarás una lista de los lenguajes más usados en base a su % de uso.</p>
-            <p>En base a estadísticas de github</p>
-        </article>
-        <article>
-            <h3><a href="pages/lists/progFaster.html">Lenguajes de programación más rápidos</a></h3>
-            <p>Aquí encontrarás una lista de los lenguajes más rápidos / más eficientes a nivel hardware.</p>
-        </article>
-        <article>
-            <h3><a href="pages/lists/progBetter.html">Lenguajes de programación según ámbito</a></h3>
-            <p>Aquí encontrarás una lista de los lenguajes más usdos en base a su % de uso.</p>
-        </article>
+        <section id="listas">
+            <h2>Los mejores lenguajes de programación</h2>
+            <p>Elegir qué lenguaje aprender o usar en tu próximo proyecto suele acabar en debate filosófico. A continuación tienes diferentes clasificaciones según su popularidad real, velocidad de ejecución y especialización.</p>
+
+            <article>
+                <h3>Lenguajes de programación más utilizados</h3>
+                <p>Un repaso a los reyes indiscutibles de la industria ordenados según su porcentaje de uso en repositorios públicos, actividad de la comunidad y demanda laboral.</p>
+                <strong>En el podio:</strong> Python, JavaScript/TypeScript y Java.
+                <p><a href="pages/lists/progUsed.html">Ver ranking completo &rarr;</a></p>
+            </article>
+
+            <article>
+                <h3>Lenguajes de programación más rápidos</h3>
+                <p>Cuando cada milisegundo cuenta y la gestión de memoria no admite excusas. Aquí encontrarás los lenguajes más eficientes a nivel de hardware y consumo energético.</p>
+                <strong>En el podio:</strong> C, C++ y Rust.
+                <p><a href="pages/lists/progFaster.html">Ver comparativa de rendimiento &rarr;</a></p>
+            </article>
+
+            <article>
+                <h3>Lenguajes de programación según ámbito</h3>
+                <p>No existe la herramienta perfecta para todo, pero sí la adecuada para cada problema. Descubre qué tecnologías dominan cada sector del desarrollo actual.</p>
+                <ul>
+                    <li><strong>Web y Backend:</strong> TypeScript, Go, PHP y C#.</li>
+                    <li><strong>IA y Ciencia de Datos:</strong> Python, R y Julia.</li>
+                    <li><strong>Sistemas y Embebidos:</strong> C, Rust y Zig.</li>
+                </ul>
+                <p><a href="pages/lists/progBetter.html">Explorar por categorías &rarr;</a></p>
+            </article>
+        </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Mi Blog de Tecnología. Todos los derechos reservados.</p>
+    <footer id="contacto">
+        <p>¿Crees que falta algún lenguaje o quieres debatir por qué tu favorito debería estar más arriba? Escríbenos a <a href="mailto:contacto@desarrolloexistencial.es">contacto@desarrolloexistencial.es</a>.</p>
+        <p>&copy; 2026 Desarrollo Existencial — Mi Blog de Tecnología. Todos los derechos reservados.</p>
     </footer>
 </body>
 </html>

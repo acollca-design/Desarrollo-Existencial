@@ -1,0 +1,77 @@
+body {
+    /* Backround propierties */
+    background-image: url(../assets/background.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+
+    /* Global propierties */
+    color: white;
+}
+
+header {
+    background-color: #000000a1;
+    border-radius: 10px;
+}
+
+section {
+    background-color: #1d5c976b;
+    border-radius: 10px;
+}
+
+article {
+    background-color: #18ca68ce;
+}
+
+
+h1 {
+    color:#ff33e4a1
+}
+
+input {
+    width: 200px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: blue;
+    border-radius: 10px;
+}
+
+textarea {
+    width: 300px;
+    height: 200px;
+}
+
+a:link {
+    text-decoration: none;
+    color:#0011ff
+}
+
+a:visited {
+    text-decoration: none;
+    color:#0011ff
+}
+
+a:hover {
+    text-decoration: underline;
+    color:#0011ff
+}
+
+
+
+/* Global classes */
+
+.invisible-link:link {
+    text-decoration: none;
+    color:inherit;
+}
+
+.invisible-link:visited {
+    text-decoration: none;
+    color:inherit;
+}
+
+.invisible-link:hover {
+    text-decoration: none;
+    color:inherit;
+}
