@@ -1,55 +1,37 @@
-#ai {
-    background-image: url("https://image-generator.com/assets/img/ai-generated-image-main.png");
+.image-list section {
     background-repeat: no-repeat;
     background-position: right;
     background-size: contain;
+}
+
+#ai {
+    background-image: url("https://image-generator.com/assets/img/ai-generated-image-main.png");
 }
 
 #microcontrolers {
     background-image: url("https://cdn-reichelt.de/bilder/web/xxl_ws/A300%2F9495925-459_01.png?type=ProductXxl&");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
 }
 
 #web {
     background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Chromium_11_Logo.svg/960px-Chromium_11_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
 }
 
 #os {
     background-image: url("https://as-it.ua/image/cache/catalog/blog/lin2-1200x900.png");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
 }
 
 #scripting {
     background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gnu-bash-logo.svg/250px-Gnu-bash-logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
 }
 
 #videogames {
     background-image: url("https://mip.web.unity.com/img/1a-FmG-d6e9UdGEoA04o_t0rob9Z66DHd_rW7tkV948/w:3600/h:2160/r:120,0,3600,2160/q:75/f:avif/aHR0cHM6Ly9jZG4uc2FuaXR5LmlvL2ltYWdlcy9mdXZiampscC9wcm9kdWN0aW9uLzc5M2NlMjExMzNhOWExZjk0ZGMxN2UwN2EwODQ5ZGViNzhjMmZkZmMtMzg0MHgyMTYwLnBuZw.avif");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
 }
 
 #desktop {
     background-image: url("https://learn.microsoft.com/en-us/windows-app/media/get-started-connect-devices-desktops-apps/windows-welcome.png");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
 }
 
 #mobile {
     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp0v7zyKiD48pyMxshVesZyNCcVUGWBlKI5FAJ4Ml5pA&s=10");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
 }
