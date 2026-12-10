@@ -4,5 +4,15 @@
 }
 
 #about-header {
-    background-image: url(../media/about-header-photo.png);
+    background-image: url("../assets/header-logo.png"), url("../assets/about-header-background.jpg");
+    background-position: left;
+    background-size: contain;
+    background-repeat: repeat;
+}
+
+#twitter-about-cards {
+    background-image: url(../assets/about-header-photo.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: contain;
 }

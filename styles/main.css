@@ -141,6 +141,10 @@ a:hover {
     width: 380px;
 }
 
+.bigger-text {
+    font-size: 1.5rem;
+}
+
 /* Tablas */
 
 .tableScroll {
