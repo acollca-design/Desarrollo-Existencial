@@ -81,3 +81,34 @@ a:hover {
     text-decoration: none;
     color:inherit;
 }
+
+
+/* Tablas */
+
+.tabla {
+    overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+th, td {
+  border: 1px solid #999;
+  padding: 8px 12px;
+}
+thead th {
+  background-color: #000000c5;
+}
+tbody tr:nth-child(even) {
+  background-color: #00000055;
+}
+
+
+footer {
+    background-color: #000000;
+}
+
+footer .icon {
+    height: 60px;
+}
