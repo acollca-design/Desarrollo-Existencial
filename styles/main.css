@@ -110,22 +110,19 @@ a:hover {
 
 /* Tablas */
 
-.tabla {
-    overflow-x: auto;
-}
-
-table {
+.enchancedTable {
   border-collapse: collapse;
   font-family: Arial, sans-serif;
+  overflow-x: auto;
 }
-th, td {
+.enchancedTable th, .enchancedTable td {
   border: 1px solid #999;
   padding: 8px 12px;
 }
-thead th {
+.enchancedTable thead th {
   background-color: #000000c5;
 }
-tbody tr:nth-child(even) {
+.enchancedTable tbody tr:nth-child(even) {
   background-color: #00000055;
 }
 
@@ -137,5 +134,5 @@ footer {
 }
 
 footer .icon {
-    height: 40px;
+    height: 25px;
 }
