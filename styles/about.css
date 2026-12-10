@@ -2,3 +2,7 @@
     height: 300px;
     width: 400px;
 }
+
+#about-header {
+    background-image: url(../media/about-header-photo.png);
+}
