@@ -73,6 +73,18 @@ textarea {
     border-radius: 10px;
 }
 
+button {
+    border-radius: 10px;
+    border: 2px solid #38bdf8;
+
+}
+
+button:hover {
+    border-radius: 10px;
+    border: 2px solid #38bdf8;
+    background-color: #1e293b;
+}
+
 a:link {
     text-decoration: none;
     color:#38bdf8
