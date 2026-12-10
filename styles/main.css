@@ -26,13 +26,24 @@ header {
 }
 
 header h1 {
-    color:#38bdf8;
+    color:#ffffff;
     text-align: center;
 
     font-family: "Share Tech Mono", monospace;
     font-weight: 400;
     font-style: normal;
     font-size: 3rem;
+
+
+    text-shadow:
+    0 0 5px #ffffff,
+    0 0 10px #ffffff,
+    0 0 15px #ffffff,
+    0 0 20px #ff2d95,
+    0 0 30px #ff2d95,
+    0 0 40px #ff2d95,
+    0 0 50px #ff2d95,
+    0 0 75px #ff2d95;
 }
 
 header p {
