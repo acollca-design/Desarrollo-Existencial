@@ -7,54 +7,60 @@ body {
     background-size: cover;
 
     /* Global propierties */
-    color: white;
+    color: #f8fafc;
 }
 
 header {
-    background-color: #000000a1;
+    background-color: #0f172ad9;
     border-radius: 10px;
 }
 
 section {
-    background-color: #1d5c976b;
+    background-color: #0f172ab3;
     border-radius: 10px;
 }
 
 article {
-    background-color: #18ca68ce;
+    background-color: #1e293bcc;
 }
 
 
 h1 {
-    color:#ff33e4a1
+    color:#38bdf8
 }
 
 input {
     width: 200px;
+    background-color: #1e293b;
+    color: #f8fafc;
     border-width: 2px;
     border-style: solid;
-    border-color: blue;
+    border-color: #38bdf8;
     border-radius: 10px;
 }
 
 textarea {
     width: 300px;
     height: 200px;
+    background-color: #1e293b;
+    color: #f8fafc;
+    border: 2px solid #38bdf8;
+    border-radius: 10px;
 }
 
 a:link {
     text-decoration: none;
-    color:#0011ff
+    color:#38bdf8
 }
 
 a:visited {
     text-decoration: none;
-    color:#0011ff
+    color:#38bdf8
 }
 
 a:hover {
     text-decoration: underline;
-    color:#0011ff
+    color:#7dd3fc
 }
 
 
