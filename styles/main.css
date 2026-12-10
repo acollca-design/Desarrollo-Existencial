@@ -10,9 +10,17 @@ body {
     color: #f8fafc;
 }
 
+
+/* Header */
+
 header {
     background-color: #0f172ad9;
     border-radius: 10px;
+
+    background-image: url("../assets/header-logo.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: contain;
 }
 
 header h1 {
@@ -122,10 +130,12 @@ tbody tr:nth-child(even) {
 }
 
 
+/* Footer */
+
 footer {
     background-color: #000000;
 }
 
 footer .icon {
-    height: 60px;
+    height: 40px;
 }
