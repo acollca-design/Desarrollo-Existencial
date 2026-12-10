@@ -114,10 +114,13 @@ a:hover {
 
 /* Tablas */
 
+.tableScroll {
+    overflow-x: auto;
+}
+
 .enchancedTable {
   border-collapse: collapse;
   font-family: Arial, sans-serif;
-  overflow-x: auto;
 }
 .enchancedTable th, .enchancedTable td {
   border: 1px solid #999;
