@@ -1,0 +1,119 @@
+#js h3 {
+    color: #f7df1e; /* Amarillo JavaScript */
+}
+
+#py h3 {
+    color: #3776ab; /* Azul Python */
+}
+
+#ts h3 {
+    color: #3178c6; /* Azul TypeScript */
+}
+
+#sh h3 {
+    color: #4eaa25; /* Verde Shell / GNU Bash */
+}
+
+#dockerfile h3 {
+    color: #2496ed; /* Azul Docker */
+}
+
+#java h3 {
+    color: #f89820; /* Naranja Java */
+}
+
+#cplusplus h3 {
+    color: #00599c; /* Azul C++ */
+}
+
+#c h3 {
+    color: #a8b9cc; /* Gris azulado C */
+}
+
+#makefile h3 {
+    color: #427819; /* Verde oliva Makefile */
+}
+
+#bat h3 {
+    color: #c1f12e; /* Verde lima Batchfile */
+}
+
+#ps1 h3 {
+    color: #5391fe; /* Azul claro PowerShell */
+}
+
+#php h3 {
+    color: #777bb4; /* Morado PHP */
+}
+
+#csharp h3 {
+    color: #68217a; /* Púrpura C# */
+}
+
+#cmake h3 {
+    color: #da3434; /* Rojo CMake */
+}
+
+#kotlin h3 {
+    color: #7f52ff; /* Violeta Kotlin */
+}
+
+#plpgsql h3 {
+    color: #336791; /* Azul PostgreSQL */
+}
+
+#swift h3 {
+    color: #f05138; /* Naranja rojizo Swift */
+}
+
+#ruby h3 {
+    color: #cc342d; /* Rojo rubí */
+}
+
+#go h3 {
+    color: #00add8; /* Cian Go */
+}
+
+#rust h3 {
+    color: #dea584; /* Óxido / Melocotón Rust */
+}
+
+#objc h3 {
+    color: #438eff; /* Azul Objective-C */
+}
+
+#dart h3 {
+    color: #0175c2; /* Azul Dart */
+}
+
+#lua h3 {
+    color: #000080; /* Azul marino Lua (o #2c2d72 si tienes fondo oscuro) */
+}
+
+#procfile h3 {
+    color: #430098; /* Morado Heroku */
+}
+
+#hcl h3 {
+    color: #844fba; /* Púrpura Terraform / HashiCorp */
+}
+
+#asm h3 {
+    color: #6e4c13; /* Bronce Assembly */
+}
+
+#nix h3 {
+    color: #5277c3; /* Azul NixOS */
+}
+
+#mako h3 {
+    color: #ff4500; /* Naranja Mako */
+}
+
+#perl h3 {
+    color: #39457e; /* Azul oscuro Perl */
+}
+
+#hack h3 {
+    color: #878787; /* Gris metálico Hack */
+}
