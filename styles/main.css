@@ -50,7 +50,7 @@ header p {
     text-align: center;
 }
 
-header li a {
+header td a {
     font-size: 1.3rem;
     background-color:#fafafa;
     border-radius: 5px;
